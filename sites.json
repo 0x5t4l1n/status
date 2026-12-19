@@ -1,0 +1,195 @@
+{
+ "title": "w4nn4d13.in status",
+ "intervalMinutes": 5,
+ "sites": [
+  {
+   "id": "advisory",
+   "name": "Advisories",
+   "group": "Projects and docs",
+   "url": "https://advisory.w4nn4d13.in/"
+  },
+  {
+   "id": "aurhub",
+   "name": "AURHub",
+   "group": "Projects and docs",
+   "url": "https://aurhub.w4nn4d13.in/"
+  },
+  {
+   "id": "burpai",
+   "name": "Burp AI",
+   "group": "Projects and docs",
+   "url": "https://burpai.w4nn4d13.in/"
+  },
+  {
+   "id": "cms",
+   "name": "CMS",
+   "group": "Projects and docs",
+   "url": "https://cms.w4nn4d13.in/"
+  },
+  {
+   "id": "cvedocs",
+   "name": "CVEDocs",
+   "group": "Projects and docs",
+   "url": "https://cvedocs.w4nn4d13.in/"
+  },
+  {
+   "id": "evergreen",
+   "name": "Evergreen",
+   "group": "Projects and docs",
+   "url": "https://evergreen.w4nn4d13.in/"
+  },
+  {
+   "id": "exectrace",
+   "name": "ExecuTrace",
+   "group": "Projects and docs",
+   "url": "https://exectrace.w4nn4d13.in/"
+  },
+  {
+   "id": "kernvigil",
+   "name": "KernVigil",
+   "group": "Projects and docs",
+   "url": "https://kernvigil.w4nn4d13.in/"
+  },
+  {
+   "id": "openlearnx",
+   "name": "OpenLearnX",
+   "group": "Projects and docs",
+   "url": "https://openlearnx.w4nn4d13.in/"
+  },
+  {
+   "id": "usbguard",
+   "name": "USBGuard",
+   "group": "Projects and docs",
+   "url": "https://usbguard.w4nn4d13.in/"
+  },
+  {
+   "id": "yalios",
+   "name": "YaliOS",
+   "group": "Projects and docs",
+   "url": "https://yalios.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-9506",
+   "name": "CVE-2026-9506",
+   "group": "CVE research",
+   "url": "https://cve-2026-9506.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-19412",
+   "name": "CVE-2026-19412",
+   "group": "CVE research",
+   "url": "https://cve-2026-19412.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-29905",
+   "name": "CVE-2026-29905",
+   "group": "CVE research",
+   "url": "https://cve-2026-29905.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-30081",
+   "name": "CVE-2026-30081",
+   "group": "CVE research",
+   "url": "https://cve-2026-30081.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-41037",
+   "name": "CVE-2026-41037",
+   "group": "CVE research",
+   "url": "https://cve-2026-41037.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-41039",
+   "name": "CVE-2026-41039",
+   "group": "CVE research",
+   "url": "https://cve-2026-41039.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-42290",
+   "name": "CVE-2026-42290",
+   "group": "CVE research",
+   "url": "https://cve-2026-42290.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-45152",
+   "name": "CVE-2026-45152",
+   "group": "CVE research",
+   "url": "https://cve-2026-45152.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-55061",
+   "name": "CVE-2026-55061",
+   "group": "CVE research",
+   "url": "https://cve-2026-55061.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-55062",
+   "name": "CVE-2026-55062",
+   "group": "CVE research",
+   "url": "https://cve-2026-55062.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-59924",
+   "name": "CVE-2026-59924",
+   "group": "CVE research",
+   "url": "https://cve-2026-59924.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-117425",
+   "name": "CVE-2026-117425",
+   "group": "CVE research",
+   "url": "https://cve-2026-117425.w4nn4d13.in/"
+  },
+  {
+   "id": "cve-2026-150447",
+   "name": "CVE-2026-150447",
+   "group": "CVE research",
+   "url": "https://cve-2026-150447.w4nn4d13.in/"
+  },
+  {
+   "id": "root",
+   "name": "w4nn4d13.in",
+   "group": "Infrastructure",
+   "url": "https://w4nn4d13.in/"
+  },
+  {
+   "id": "www",
+   "name": "www.w4nn4d13.in",
+   "group": "Infrastructure",
+   "url": "https://www.w4nn4d13.in/"
+  },
+  {
+   "id": "attackgraph",
+   "name": "AttackGraph",
+   "group": "Infrastructure",
+   "url": "https://attackgraph.w4nn4d13.in/",
+   "probe": "https://website--fluffy-donut-5ea1b7.netlify.app/"
+  },
+  {
+   "id": "git",
+   "name": "Git",
+   "group": "Infrastructure",
+   "url": "https://git.w4nn4d13.in/"
+  },
+  {
+   "id": "chat",
+   "name": "Chat",
+   "group": "Infrastructure",
+   "url": "https://chat.w4nn4d13.in/"
+  },
+  {
+   "id": "ssh",
+   "name": "SSH (Cloudflare Access)",
+   "group": "Infrastructure",
+   "url": "https://ssh.w4nn4d13.in/",
+   "expect": "<500"
+  },
+  {
+   "id": "trace",
+   "name": "Trace relay",
+   "group": "Infrastructure",
+   "url": "https://trace.w4nn4d13.in/",
+   "expect": "<500"
+  }
+ ]
+}

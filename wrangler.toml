@@ -1,0 +1,13 @@
+name = "status-w4nn4d13"
+main = "dist/worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+routes = [{ pattern = "status-api.w4nn4d13.in", custom_domain = true }]
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[kv_namespaces]]
+binding = "STATE"
+id = "5ec0b59ac9d44602995604eabde69043"
